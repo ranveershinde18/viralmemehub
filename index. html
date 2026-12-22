@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ViralMemeHub - Funny Marathi & Hindi Memes</title>
+  <meta name="description" content="Discover, enjoy and download funny Marathi, Hindi and English memes on ViralMemeHub.">
+  <meta name="theme-color" content="#10111b">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="./">😂 ViralMemeHub</a>
+  <button id="themeBtn" class="theme-btn">☀️</button>
+</header>
+
+<section class="hero">
+  <span class="tag">🔥 DAILY MEMES</span>
+  <h1>Welcome to <span>ViralMemeHub</span></h1>
+  <p>Discover Funny Memes • Download • Share</p>
+  <p>तुमचे आवडते Memes पाहा आणि Download करा!</p>
+
+  <input id="searchInput"
+    type="search"
+    placeholder="Search memes... / Meme शोधा">
+</section>
+
+<nav class="categories" id="categories">
+  <button class="active" data-category="All">All</button>
+  <button data-category="Marathi">Marathi</button>
+  <button data-category="Hindi">Hindi</button>
+  <button data-category="English">English</button>
+  <button data-category="Student">Student</button>
+  <button data-category="Funny">Funny</button>
+</nav>
+
+<main class="container">
+  <div class="section-heading">
+    <h2>🔥 Latest Memes</h2>
+    <span id="memeCount">0 Memes</span>
+  </div>
+
+  <div id="memeGrid" class="meme-grid"></div>
+
+  <p id="emptyMessage" class="empty" hidden>
+    No memes found! Try another search.
+  </p>
+</main>
+
+<section class="about">
+  <h2>About ViralMemeHub</h2>
+  <p>
+    ViralMemeHub is a place to explore and download
+    entertaining Marathi, Hindi and English memes.
+  </p>
+  <p>
+    ViralMemeHub हे तुमच्या मनोरंजनासाठी बनवलेले
+    Meme Download Platform आहे.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 ViralMemeHub. All Rights Reserved.</p>
+  <div>
+    <a href="about.html">About</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p>Made with ❤️ for Meme Lovers</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
